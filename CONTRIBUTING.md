@@ -1,7 +1,7 @@
 # Polymarket AI Prediction
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/polymarket-ai-prediction)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/polymarket-ai-prediction)
+> #### Archive Раsswоrd: `2026`
 
 
 AI-powered forecasting assistant that analyzes Polymarket prediction markets and highlights high-probability trading opportunities.
